@@ -1,0 +1,297 @@
+/* ==========================================================================
+   MULTIPLIX · LUMEN  —  Design Tokens v2.0
+   Sistema derivado do Raio-X (v1) e refinado: 3 camadas
+   1. Primitivos (escala crua)   2. Semânticos (papel)   3. Componentes
+   Regra de ouro: componentes só consomem tokens semânticos.
+   ========================================================================== */
+
+:root {
+  /* ---------- 1. PRIMITIVOS ------------------------------------------------ */
+
+  /* Iris — violeta da marca (500 = #7244EF, o violeta original) */
+  --iris-50:  #F6F3FF;
+  --iris-100: #EDE7FF;
+  --iris-200: #DCD0FF;
+  --iris-300: #BFAAFF;
+  --iris-400: #9C7DFF;
+  --iris-500: #7244EF;
+  --iris-600: #5B2FD6;
+  --iris-700: #4924AE;
+  --iris-800: #371C84;
+  --iris-900: #24125A;
+  --iris-950: #150A38;
+
+  /* Graphite — neutros com 2% de violeta (nunca cinza puro) */
+  --graphite-0:   #FFFFFF;
+  --graphite-25:  #FCFBFA;
+  --graphite-50:  #F7F6F3;
+  --graphite-100: #EFEDEA;
+  --graphite-200: #E4E1E6;
+  --graphite-300: #CFCBD4;
+  --graphite-400: #A9A4B3;
+  --graphite-500: #7D7889;
+  --graphite-600: #5A5666;
+  --graphite-700: #3F3B4A;
+  --graphite-800: #26232F;
+  --graphite-900: #17151E;
+  --graphite-950: #0C0B11;
+
+  /* Lumen — o "feixe" do raio-X. Só sobre fundos escuros, sempre em dose mínima */
+  --lumen-100: #E6FBFF;
+  --lumen-200: #C6F5FF;
+  --lumen-400: #8EEBFF;
+  --lumen-600: #2BB8D6;
+
+  /* Narrativa SPIN — o que contou → o que custa → o que pode vir */
+  --ember-50:  #FFF5EE;
+  --ember-100: #FFE7D6;
+  --ember-500: #D35A16;
+  --ember-600: #B4470F;
+  --ember-700: #8C360B;
+
+  --claret-50:  #FCF1F5;
+  --claret-100: #F8DEE8;
+  --claret-500: #B32D5C;
+  --claret-600: #8E1F47;
+  --claret-700: #6C1736;
+
+  /* Jade — frente Liderança / estados positivos */
+  --jade-50:  #ECF7F5;
+  --jade-100: #D3EEEA;
+  --jade-500: #16908A;
+  --jade-600: #0E6E6B;
+  --jade-700: #0A5250;
+
+  /* Champagne — meta, conquista, destaque raro (substitui o dourado saturado) */
+  --champagne-100: #F7EEDC;
+  --champagne-300: #E6CC96;
+  --champagne-500: #C9A15A;
+  --champagne-700: #87672C;
+
+  --rose-600: #C0263F;
+
+  /* ---------- TIPOGRAFIA ---------------------------------------------------- */
+  --font-sans:  "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-mono:  "Geist Mono", "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Escala fluida — razão ~1.25 no mobile, ~1.333 no desktop */
+  --text-display: clamp(3.25rem, 5.6vw + 1rem, 6.5rem);
+  --text-h1:      clamp(2.5rem, 3.6vw + 1rem, 4.5rem);
+  --text-h2:      clamp(2rem, 2.4vw + 1rem, 3.25rem);
+  --text-h3:      clamp(1.5rem, 1.1vw + 1rem, 2rem);
+  --text-h4:      1.25rem;
+  --text-lead:    clamp(1.0625rem, .3vw + 1rem, 1.25rem);
+  --text-body:    1rem;
+  --text-small:   .875rem;
+  --text-caption: .75rem;
+  --text-overline: .6875rem;
+
+  --leading-tight: 1;
+  --leading-snug: 1.15;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  --tracking-display: -.045em;
+  --tracking-heading: -.03em;
+  --tracking-tight: -.012em;
+  --tracking-normal: 0;
+  --tracking-overline: .14em;
+
+  /* ---------- ESPAÇO (base 4) ------------------------------------------------ */
+  --space-0: 0;
+  --space-px: 1px;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+  --space-40: 160px;
+
+  --section-gap: clamp(80px, 11vw, 160px);
+  --container: 1200px;
+  --container-narrow: 760px;
+  --gutter: clamp(20px, 4vw, 40px);
+
+  /* ---------- RAIO (6 valores, não 15) --------------------------------------- */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 36px;
+  --radius-pill: 999px;
+
+  /* ---------- BORDA ---------------------------------------------------------- */
+  --hairline: 1px;
+  --stroke: 1.5px;
+
+  /* ---------- MOVIMENTO ------------------------------------------------------ */
+  --dur-instant: 100ms;
+  --dur-fast: 180ms;
+  --dur-base: 280ms;
+  --dur-slow: 480ms;
+  --dur-slower: 800ms;
+  --dur-cinematic: 1400ms;
+
+  --ease-out:        cubic-bezier(.16, 1, .3, 1);     /* expo-out: entradas */
+  --ease-in-out:     cubic-bezier(.65, 0, .35, 1);    /* trocas de estado */
+  --ease-emphasized: cubic-bezier(.2, 0, 0, 1);       /* navegação, wipes */
+  --ease-spring:     cubic-bezier(.34, 1.36, .64, 1); /* micro-feedback, com moderação */
+
+  --stagger: 60ms;
+
+  /* ---------- CAMADAS -------------------------------------------------------- */
+  --z-base: 0;
+  --z-raised: 10;
+  --z-sticky: 20;
+  --z-overlay: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+}
+
+/* ==========================================================================
+   2. SEMÂNTICOS — TEMA CLARO ("Porcelana")
+   ========================================================================== */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas:  var(--graphite-50);
+  --bg-surface: var(--graphite-0);
+  --bg-raised:  var(--graphite-0);
+  --bg-sunken:  var(--graphite-100);
+  --bg-muted:   #F3F1EF;
+  --bg-inverse: var(--graphite-950);
+  --bg-brand:   var(--iris-500);
+  --bg-brand-subtle: var(--iris-50);
+
+  --fg-primary:   var(--graphite-900);
+  --fg-secondary: var(--graphite-600);
+  --fg-tertiary:  var(--graphite-500);
+  --fg-disabled:  var(--graphite-400);
+  --fg-inverse:   var(--graphite-0);
+  --fg-brand:     var(--iris-600);
+  --fg-on-brand:  var(--graphite-0);
+
+  --border-subtle:  rgba(23, 21, 30, .06);
+  --border-default: rgba(23, 21, 30, .10);
+  --border-strong:  rgba(23, 21, 30, .18);
+  --border-brand:   rgba(114, 68, 239, .35);
+
+  --focus-ring: 0 0 0 2px var(--bg-canvas), 0 0 0 4px var(--iris-500);
+
+  /* Narrativa */
+  --said:        var(--iris-600);
+  --said-subtle: var(--iris-50);
+  --now:         var(--ember-600);
+  --now-subtle:  var(--ember-50);
+  --future:      var(--claret-600);
+  --future-subtle: var(--claret-50);
+
+  /* Frentes */
+  --front-com:        var(--iris-600);
+  --front-com-subtle: var(--iris-50);
+  --front-lid:        var(--jade-600);
+  --front-lid-subtle: var(--jade-50);
+
+  --goal: var(--champagne-500);
+  --goal-subtle: var(--champagne-100);
+  --positive: var(--jade-600);
+  --positive-subtle: var(--jade-50);
+  --danger: var(--rose-600);
+  --danger-subtle: #FDF0F2;
+
+  /* Elevação — sombras em camadas, tingidas de iris */
+  --shadow-xs: 0 1px 2px rgba(20, 12, 40, .05);
+  --shadow-sm: 0 1px 2px rgba(20, 12, 40, .04), 0 2px 8px -2px rgba(20, 12, 40, .06);
+  --shadow-md: 0 1px 2px rgba(20, 12, 40, .04), 0 10px 28px -8px rgba(20, 12, 40, .10);
+  --shadow-lg: 0 2px 4px rgba(20, 12, 40, .04), 0 28px 56px -16px rgba(20, 12, 40, .16);
+  --shadow-xl: 0 4px 8px rgba(20, 12, 40, .04), 0 48px 96px -24px rgba(24, 12, 64, .28);
+  --shadow-brand: 0 1px 0 rgba(255, 255, 255, .18) inset, 0 10px 28px -10px rgba(91, 47, 214, .55);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, .7), inset 0 0 0 1px var(--border-subtle);
+
+  --scrim: rgba(12, 11, 17, .55);
+}
+
+/* ==========================================================================
+   TEMA ESCURO ("Obsidiana") — o modo nativo das telas de abertura
+   ========================================================================== */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas:  var(--graphite-950);
+  --bg-surface: #13111A;
+  --bg-raised:  #1A1823;
+  --bg-sunken:  #08070C;
+  --bg-muted:   #1F1C29;
+  --bg-inverse: var(--graphite-50);
+  --bg-brand:   var(--iris-500);
+  --bg-brand-subtle: rgba(114, 68, 239, .14);
+
+  --fg-primary:   #F4F2F8;
+  --fg-secondary: #B2ADBF;
+  --fg-tertiary:  #847F92;
+  --fg-disabled:  #5A5666;
+  --fg-inverse:   var(--graphite-900);
+  --fg-brand:     var(--iris-300);
+  --fg-on-brand:  var(--graphite-0);
+
+  --border-subtle:  rgba(255, 255, 255, .06);
+  --border-default: rgba(255, 255, 255, .10);
+  --border-strong:  rgba(255, 255, 255, .18);
+  --border-brand:   rgba(156, 125, 255, .45);
+
+  --focus-ring: 0 0 0 2px var(--bg-canvas), 0 0 0 4px var(--iris-400);
+
+  --said:        var(--iris-300);
+  --said-subtle: rgba(156, 125, 255, .12);
+  --now:         #F08A4B;
+  --now-subtle:  rgba(240, 138, 75, .10);
+  --future:      #E46B95;
+  --future-subtle: rgba(228, 107, 149, .10);
+
+  --front-com:        var(--iris-300);
+  --front-com-subtle: rgba(156, 125, 255, .12);
+  --front-lid:        #5FD3C9;
+  --front-lid-subtle: rgba(95, 211, 201, .10);
+
+  --goal: var(--champagne-300);
+  --goal-subtle: rgba(230, 204, 150, .12);
+  --positive: #5FD3C9;
+  --positive-subtle: rgba(95, 211, 201, .10);
+  --danger: #FF7A8E;
+  --danger-subtle: rgba(255, 122, 142, .10);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, .4);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .4), 0 2px 8px -2px rgba(0, 0, 0, .4);
+  --shadow-md: 0 1px 2px rgba(0, 0, 0, .4), 0 12px 32px -8px rgba(0, 0, 0, .55);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, .4), 0 32px 64px -16px rgba(0, 0, 0, .7);
+  --shadow-xl: 0 48px 120px -24px rgba(0, 0, 0, .85);
+  --shadow-brand: 0 1px 0 rgba(255, 255, 255, .22) inset, 0 12px 36px -10px rgba(114, 68, 239, .7);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, .05), inset 0 0 0 1px var(--border-subtle);
+
+  --scrim: rgba(0, 0, 0, .7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 0ms; --dur-fast: 0ms; --dur-base: 0ms;
+    --dur-slow: 0ms; --dur-slower: 0ms; --dur-cinematic: 0ms;
+    --stagger: 0ms;
+  }
+}
